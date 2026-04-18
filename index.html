@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gaming Tool Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body { background-color: #0f172a; color: white; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .card { background: #1e293b; border: 1px solid #334155; border-radius: 12px; transition: 0.3s; }
+        .card:hover { border-color: #38bdf8; box-shadow: 0 0 15px rgba(56, 189, 248, 0.2); }
+        .btn-neon { background: #38bdf8; color: #0f172a; font-weight: bold; }
+        .btn-neon:hover { background: #7dd3fc; }
+    </script>
+</head>
+<body class="p-6">
+
+    <div class="max-w-4xl mx-auto">
+        <header class="text-center mb-10">
+            <h1 class="text-4xl font-bold text-sky-400">GAMING MASTER HUB</h1>
+            <p class="text-gray-400 mt-2">Manage your account and tools</p>
+        </header>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            
+            <div class="card p-6">
+                <h2 class="text-xl font-semibold mb-4">Token Decoder</h2>
+                <input type="text" placeholder="Enter Token..." class="w-full p-2 rounded bg-slate-800 border border-slate-700 mb-4 focus:outline-none focus:border-sky-500">
+                <button onclick="useAPI('decode')" class="w-full btn-neon py-2 rounded">DECODE</button>
+            </div>
+
+            <div class="card p-6">
+                <h2 class="text-xl font-semibold mb-4">Bind New Email</h2>
+                <input type="email" placeholder="New Email Address" class="w-full p-2 rounded bg-slate-800 border border-slate-700 mb-4 focus:outline-none focus:border-sky-500">
+                <button onclick="useAPI('bind')" class="w-full btn-neon py-2 rounded">BIND NOW</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        // Yahan aap apni API connect karenge
+        async function useAPI(action) {
+            alert(action + " processing... Yahan apni API link karein.");
+            
+            /* Example Fetch:
+            const response = await fetch('AAPKI_API_URL_YAHAN', {
+                method: 'POST',
+                body: JSON.stringify({ action: action })
+            });
+            const data = await response.json();
+            console.log(data);
+            */
+        }
+    </script>
+</body>
+    </html>
+      
